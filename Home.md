@@ -21,7 +21,9 @@ You'll see the output in the relion GUI update with information on data being up
 
 ## To kill job
 
-For the given job that you are monitoring, select 'Job actions > Edit note'. Onto the last line of the note, include the text 'Kill job'. 
+For the given job that you are monitoring, select 'Job actions > Edit note'. 
+
+Then, onto the last line of note, include the text **Kill job**. _{Case sensitive, must include a capital 'K'}_ 
 
 This will terminate the job and stop the instance.
 
