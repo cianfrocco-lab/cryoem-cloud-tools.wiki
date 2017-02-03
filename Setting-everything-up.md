@@ -2,7 +2,7 @@
 Each user needs to have the appropriate permissions & keypair created for them.
 * Keypair
 * Access ID & Secret ID
-* Access to EC2 & S3
+* Access to EC2 & S3: IAM=AmazonEC2FullAccess & AmazonS3FullAccess
 
 In the home directory of the user, create a directory: 
 <pre>/home/[user]/.aws/</pre>
