@@ -37,3 +37,9 @@ Installing relion on a mac:
 Minimally set: 
 export PATH={pathToRelionRepo}/build/bin:$PATH
 export LD_LIBRARY_PATH={pathToRelionRepo}/build/lib:$LD_LIBRARY_PATH
+
+Install Fabric
+* pip install --upgrade pip
+* pip install fabric 
+
+For mac, replace rclone in AWS with http://downloads.rclone.org/rclone-v1.35-osx-amd64.zip
