@@ -16,5 +16,19 @@ Edit aws_init.sh to include:
 * research group name
 
 Installing relion on a mac: 
-* Download relion from github
+
 * Install cmake: https://cmake.org/download/ --> cmake-3.8.0-rc1-Darwin-x86_64.dmg ; drag to Applications folder
+* Install openmpi: https://wiki.helsinki.fi/display/HUGG/Open+MPI+install+on+Mac+OS+X
+* Download link: http://www.open-mpi.org/software/ompi/v1.6/downloads/openmpi-1.6.5.tar.gz
+* untar file
+* $ cd openmpi-1.6.5
+* $ ./configure
+* $ make all install
+* A lot of text printed to screen
+
+* Download relion from github
+* $ cd relion/
+* $ mkdir build
+* $ cd build
+* $ /Applications/CMake.app/Contents/bin/cmake ..
+* $ make
