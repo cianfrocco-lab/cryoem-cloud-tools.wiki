@@ -32,3 +32,7 @@ Installing relion on a mac:
 * $ cd build
 * $ /Applications/CMake.app/Contents/bin/cmake ..
 * $ make
+
+Minimally set: 
+export PATH={pathToRelionRepo}/build/bin:$PATH
+export LD_LIBRARY_PATH={pathToRelionRepo}/build/lib:$LD_LIBRARY_PATH
