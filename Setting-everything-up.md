@@ -6,13 +6,14 @@ Each user needs to have the appropriate permissions & keypair created for them.
 
 In the home directory of the user, create a directory: 
 <pre>/home/[user]/.aws/</pre>
+Place * path to AWS code directory into .aws/aws_init.sh
 
 Into this directory, place aws_init.sh. 
 
 Edit aws_init.sh to include: 
 * Absolute path to key pair
 * Access & secret ID
-* path to AWS code directory
+
 * research group name
 
 Installing relion on a mac: 
