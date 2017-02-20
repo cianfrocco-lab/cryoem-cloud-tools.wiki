@@ -14,3 +14,7 @@ Edit aws_init.sh to include:
 * Access & secret ID
 * path to AWS code directory
 * research group name
+
+Installing relion on a mac: 
+* Download relion from github
+* Install cmake: https://cmake.org/download/ --> cmake-3.8.0-rc1-Darwin-x86_64.dmg ; drag to Applications folder
