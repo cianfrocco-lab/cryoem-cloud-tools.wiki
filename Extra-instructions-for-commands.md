@@ -6,3 +6,5 @@ For movie alignment:
 For CTF estimation: 
 * Including s3-{bucketname} into Input movies STAR file will have script start with movies already on the cloud
 * Only supporting Gctf at this time
+
+For movie refinement - this will assume that the Import/micrographs.star file ALREADY has a corresponding S3 bucket in the cloud. this script will not be able to upload all movies at this point.
