@@ -17,3 +17,9 @@ List all directories in a given project:
 Subdirectories in project rln-aws-leschziner-mike-oregon-relion-movie-test for user mike_oregon:
 -----------------------------------------------
 rln-aws-leschziner-mike-oregon-relion-movie-test-job001</pre>
+
+Clone project information into current directory: 
+-> bring down from main project directory rln-aws-{team}-{keyname}-{project}
+* .aws_relion
+* .aws_project
+* aws_relion_costs.txt
