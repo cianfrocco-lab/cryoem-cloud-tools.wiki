@@ -20,9 +20,19 @@ This will list all project names from the file {rln-aws-{team}-{keyname}/aws_pro
 
 List all directories in a given project:
  
+<pre>$ aws_relion_listProjects relion-movie-test
+
+Subdirectories & files in project relion-movie-test for user mike_oregon:
+-----------------------------------------------
+motioncorr-job192/
+motioncorr-job193/
+motioncorr-job196/
+motioncorr-job197/
+motioncorr-job198/</pre>
 
 Clone project information into current directory: 
 -> bring down from main project directory rln-aws-{team}-{keyname}-{project}
 * .aws_relion
 * .aws_project
 * aws_relion_costs.txt
+* whole directory ? 
