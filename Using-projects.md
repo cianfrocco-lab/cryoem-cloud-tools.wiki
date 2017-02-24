@@ -30,9 +30,5 @@ motioncorr-job196/
 motioncorr-job197/
 motioncorr-job198/</pre>
 
-Clone project information into current directory: 
--> bring down from main project directory rln-aws-{team}-{keyname}-{project}
-* .aws_relion
-* .aws_project
-* aws_relion_costs.txt
-* whole directory ? 
+Clone entire project (everything except movies) information into current directory: 
+<pre>aws_project clone [projectname]</pre>
