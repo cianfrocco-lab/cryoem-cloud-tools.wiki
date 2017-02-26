@@ -11,3 +11,5 @@ For CTF estimation:
 * Only supporting Gctf at this time
 
 For movie refinement - this will assume that the Import/micrographs.star file ALREADY has a corresponding S3 bucket in the cloud. this script will not be able to upload all movies at this point.
+
+In general - remove any weird symbols from Relion GUI - sometimes they show up for software paths.
