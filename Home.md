@@ -15,8 +15,7 @@ When you want to submit a job to run on AWS for 2D classification, 3D classifica
 You'll see the output in the relion GUI update with information on data being uploaded to AWS. Then, once the job is running, all output files will be synced back to the relion working directory in real time. When the job finishes, the instance will be automatically shut down.
 
 ## Note
-* **IMPORTANT**: You cannot close out of the terminal, the AWS job will likely fail. {Work in progress}
-* All job parameters do NOT matter in the GUI. The AWS command on the back end takes care of all of that, so don't worry about setting any flags / GPUs / MPI processes
+* NONE of the job parameters in the GUI are include in the AWS command. The AWS command on the back end takes care of all of that, so don't worry about setting any flags / GPUs / MPI processes
 
 
 ## To kill job
