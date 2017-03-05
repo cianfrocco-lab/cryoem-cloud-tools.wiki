@@ -9,7 +9,7 @@ When you want to submit a job to run on AWS for 2D classification, 3D classifica
 * Submit to queue? **YES**
 * Queue name: _{not used, leave default}_
 * Queue submit command: **qsub_aws**
-* Standard submission script: **/home/michaelc/Scripts/AWS/relion_qsub.sh** {Should be default}
+* Standard submission script: **/home/michaelc/Scripts/AWS/relion/relion_qsub.sh** {Should be default}
 * Click **_Run now!_**
 
 You'll see the output in the relion GUI update with information on data being uploaded to AWS. Then, once the job is running, all output files will be synced back to the relion working directory in real time. When the job finishes, the instance will be automatically shut down.
